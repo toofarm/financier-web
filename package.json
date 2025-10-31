@@ -1,0 +1,38 @@
+{
+  "name": "@financier/web",
+  "version": "1.0.0",
+  "description": "Financier Web Application (Next.js)",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf .next dist"
+  },
+  "dependencies": {
+    "@financier/shared": "file:../../packages/shared",
+    "@hookform/resolvers": "^3.9.0",
+    "autoprefixer": "^10.4.21",
+    "bcryptjs": "^2.4.3",
+    "next": "^15.5.2",
+    "next-auth": "^4.24.10",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.52.1",
+    "tailwindcss": "^4.1.13",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^15.5.2",
+    "typescript": "^5.9.2"
+  }
+}

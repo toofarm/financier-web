@@ -1,0 +1,32 @@
+/* Import shared Tailwind styles */
+@import "../../packages/shared/src/styles/globals.css";
+
+/* Web-specific styles */
+html {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Next.js specific styles */
+#__next {
+  min-height: 100vh;
+}
+
+/* Custom web components */
+.web-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 768px) {
+  .web-container {
+    padding: 0 2rem;
+  }
+}
